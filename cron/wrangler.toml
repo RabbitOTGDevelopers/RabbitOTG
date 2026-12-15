@@ -1,0 +1,9 @@
+# The every-minute timer (a separate, tiny Cloudflare Worker; Pages projects cannot have timers).
+# tools/setup.mjs deploys it with SITE_URL set to the website and the secret CRON_SECRET (the same value the website has).
+name = "rabbitotg-timer"
+main = "index.js"
+compatibility_date = "2025-06-01"
+workers_dev = false   # no web address: it is only a timer (also avoids a workers.dev question on first deploy)
+
+[triggers]
+crons = ["* * * * *"]   # every minute (the free plan allows 5 timers per account; this uses 1)

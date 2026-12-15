@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "104526247222",
+    "project_id": "rabbitotg-e49e5",
+    "storage_bucket": "rabbitotg-e49e5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:104526247222:android:305367ed95dd6d0fc06f97",
+        "android_client_info": {
+          "package_name": "com.rabbitotg.customer"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAxWlJyhyJOgC3RybujfW4WDfiQ9bAZiTU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:104526247222:android:29dab42a80ac26c1c06f97",
+        "android_client_info": {
+          "package_name": "com.rabbitotg.worker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAxWlJyhyJOgC3RybujfW4WDfiQ9bAZiTU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

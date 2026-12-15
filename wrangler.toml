@@ -1,0 +1,13 @@
+# Cloudflare Pages project. The setup script fills in database_id for you.
+name = "rabbitotg"
+compatibility_date = "2025-06-01"
+pages_build_output_dir = "./public"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "rabbitotg"
+database_id = "REPLACE-ME-setup-fills-this-in"
+
+# Workers AI for the customer app's task assistant (lib/ai.js). No key needed; free plan: 10,000 Neurons a day.
+[ai]
+binding = "AI"

@@ -1,0 +1,5 @@
+# Generated files: rebuilt by their scripts (tools/make_cn.py, tools/make_app_i18n.py, tools/make_icons.py)
+public/js/i18n.cn.js
+apps/
+# HTML is left as written: re-flowing it can change the spaces between inline elements on the page
+*.html

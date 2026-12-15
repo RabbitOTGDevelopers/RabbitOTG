@@ -1,0 +1,16 @@
+# Security headers for Netlify and Cloudflare Pages (other hosts: copy these into the host's header settings).
+# connect-src allows your Supabase project. If you use a custom domain for Supabase, add it there.
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=()
+  Content-Security-Policy: default-src 'self'; script-src 'self' https://challenges.cloudflare.com; frame-src https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://*.supabase.co; frame-ancestors 'none'; base-uri 'self'; object-src 'none'; form-action 'self'
+
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+/admin*
+  X-Robots-Tag: noindex
+  Cache-Control: no-store
+/api/*
+  Cache-Control: no-store

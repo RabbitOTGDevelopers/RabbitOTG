@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>RabbitOTG (Rabbit On The Go): On-demand help</title>
+<meta name="description" content="RabbitOTG connects people who need short-term help with people who want flexible work in Hong Kong. Pre-launch preview.">
+<meta name="theme-color" content="#001b3a">
+<meta property="og:type" content="website">
+<meta property="og:title" content="RabbitOTG: on-demand help in Hong Kong">
+<meta property="og:description" content="Register as a worker and help us reach 1,000 workers before launch.">
+
+<link rel="icon" href="favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png"><link rel="icon" type="image/png" sizes="192x192" href="assets/favicon-192.png"><link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&family=Silkscreen&family=Noto+Sans+HK:wght@400;500;700;800&family=Noto+Sans+SC:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+<defs>
+<symbol id="i-balloon" viewBox="0 0 24 24"><ellipse cx="12" cy="9" rx="6" ry="7"/><path d="M12 16v1.5M12 17.5c0 2-1.5 2.5-1.5 4.5"/></symbol>
+<symbol id="i-camera" viewBox="0 0 24 24"><path d="M4 8h3l2-3h6l2 3h3a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"/><circle cx="12" cy="13.5" r="3.5"/></symbol>
+<symbol id="i-sparkle" viewBox="0 0 24 24"><path d="M11 3l2 5.5L18.5 10.5 13 12.5 11 18l-2-5.5L3.5 10.5 9 8.5z"/><path d="M19 15l.7 2 2 .7-2 .7-.7 2-.7-2-2-.7 2-.7z"/></symbol>
+<symbol id="i-box" viewBox="0 0 24 24"><path d="M21 8l-9-5-9 5v8l9 5 9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/></symbol>
+<symbol id="i-bike" viewBox="0 0 24 24"><circle cx="6" cy="17" r="3"/><circle cx="18" cy="17" r="3"/><path d="M6 17l3-7h5l4 7M9 10H7M14 10l-1-3h-2"/></symbol>
+<symbol id="i-utensils" viewBox="0 0 24 24"><path d="M6 3v7a2 2 0 0 0 4 0V3M8 3v18M18 21V3c-2.5 1-4 4-4 8h4"/></symbol>
+<symbol id="i-bag" viewBox="0 0 24 24"><path d="M5 8h14l-1 12H6z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></symbol>
+<symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10M10 20v-6h4v6"/></symbol>
+<symbol id="i-plus" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></symbol>
+<symbol id="i-user-plus" viewBox="0 0 24 24"><circle cx="9" cy="8" r="4"/><path d="M2 20c0-4 3-6 7-6s7 2 7 6M19 8v6M16 11h6"/></symbol>
+<symbol id="i-list" viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4h6v3H9zM9 12h6M9 16h4"/></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+<symbol id="i-tag" viewBox="0 0 24 24"><path d="M3 12V4a1 1 0 0 1 1-1h8l9 9-9 9z"/><circle cx="8" cy="8" r="1.4"/></symbol>
+<symbol id="i-up" viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></symbol>
+<symbol id="i-id" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="M6 16c.6-1.5 2-2 3-2s2.4.5 3 2M14 10h4M14 14h3"/></symbol>
+<symbol id="i-phone" viewBox="0 0 24 24"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 18h2"/></symbol>
+<symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol>
+<symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6 7-11a7 7 0 0 0-14 0c0 5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+<symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></symbol>
+<symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.5-6 8-6s8 2 8 6"/></symbol>
+<symbol id="i-share" viewBox="0 0 24 24"><circle cx="6" cy="12" r="2.5"/><circle cx="17" cy="6" r="2.5"/><circle cx="17" cy="18" r="2.5"/><path d="M8.2 10.8l6.6-3.6M8.2 13.2l6.6 3.6"/></symbol>
+<symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h8"/></symbol>
+<symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol>
+<symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></symbol>
+<symbol id="i-clock2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+</defs>
+</svg>
+
+<nav aria-label="Main"><div class="wrap">
+<a class="logo" href="#home" aria-label="RabbitOTG home"><img src="assets/rabbitotg-logo.webp" width="164" height="42" alt="RabbitOTG, Rabbit On The Go"></a>
+<div class="lang" role="group" aria-label="Language"><button type="button" data-lang="en" aria-pressed="true" aria-label="English" title="English">EN</button><button type="button" data-lang="zh" aria-pressed="false" aria-label="繁體中文" title="繁體中文" lang="zh-Hant">繁</button><button type="button" data-lang="cn" aria-pressed="false" aria-label="简体中文" title="简体中文" lang="zh-Hans">简</button></div>
+<button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="links"><svg class="ico" aria-hidden="true"><use href="#i-menu"/></svg></button>
+<div class="links" id="links">
+<a href="#home">Home</a><a href="#find">Find Workers</a><a href="#how">How It Works</a><a href="#join">Become a Worker</a><a href="#jobs">Explore Jobs</a><a href="#about">About Us</a><a href="#signup">Sign Up</a><a class="btn pri" href="#ai">Find Help Now</a>
+</div></div></nav>
+
+<div id="v-home">
+<header id="home" class="hero">
+<picture>
+<source media="(max-width:1099px)" srcset="assets/hero-clean-mobile.webp" width="1310" height="667">
+<img class="hero-img" src="assets/hero-clean.webp" width="2000" height="667" alt="Five RabbitOTG helpers in blue uniforms walk along Hong Kong's harbour carrying drinks, a camera, cleaning supplies and a parcel" fetchpriority="high">
+</picture>
+<div class="hero-copy"><div>
+<p class="eyebrow">On-demand help in Hong Kong</p>
+<h1 data-i18nh>Need a Helping Hand? <em>RabbitOTG</em> Is Here.</h1>
+<p class="l">From party helpers to photographers, find the right people for your task. Tell our AI what you need or choose your workers yourself.</p>
+<div class="ctas"><a class="btn pri" href="#ai">Find Help Now <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a><a class="btn sec" href="#join">Earn with RabbitOTG</a></div>
+</div></div>
+</header>
+
+<main id="main">
+<div class="hirebox"><div class="wrap">
+<form class="widget" id="hf" aria-label="Start a task">
+<label class="sr" for="hw">What do you need help with?</label>
+<input id="hw" placeholder="What do you need help with?" autocomplete="off">
+<div class="wrow"><div><label for="hl">Location</label><input id="hl" placeholder="e.g. Kowloon Tong" autocomplete="off"></div><div><label for="hd">Date and time</label><input id="hd" type="datetime-local"></div><button class="btn pri" id="go" type="submit">Find My Team</button></div>
+<div class="chips ex" id="ex" role="group" aria-label="Example requests"><button class="chip" type="button">I need two helpers for a birthday party.</button><button class="chip" type="button">Find a photographer for this Saturday.</button><button class="chip" type="button">I need three people to help me move.</button><button class="chip" type="button">I need a cleaner for two hours.</button></div>
+<p class="tag">This opens our AI assistant demo. It turns your request into a job post you can edit. No workers are contacted.</p>
+</form>
+</div></div>
+
+<section class="trust" aria-label="Platform numbers"><div class="wrap">
+<div class="milestone light" data-milestone>
+<div class="ms-head"><div><p class="ms-kicker">Worker milestone</p><p class="ms-count"><b class="ms-num" data-ms-count>0</b><span class="ms-of"> / <span data-ms-goal>1,000</span></span></p><p class="ms-sub">workers registered</p></div><p class="ms-pct" data-ms-pct>0%</p></div>
+<div class="ms-track" role="progressbar" aria-valuemin="0" aria-valuemax="1000" aria-valuenow="0" aria-label="Worker registrations toward the goal"><i class="ms-fill" data-ms-fill></i><span class="ms-tick" style="left:10%"></span><span class="ms-tick" style="left:25%"></span><span class="ms-tick" style="left:50%"></span><span class="ms-tick" style="left:75%"></span><span class="ms-tick" style="left:100%"></span></div>
+<ol class="ms-marks" aria-hidden="true"><li style="left:10%">100</li><li style="left:25%">250</li><li style="left:50%">500</li><li style="left:75%">750</li><li style="left:100%">1,000</li></ol>
+<p class="ms-note"><span data-ms-left></span> <span class="ms-mode" data-ms-mode></span></p>
+</div>
+<div class="stats" id="stats" data-skip></div>
+</div></section>
+
+<section class="blk stage"><div class="wrap">
+<h2>Help for every kind of task</h2>
+<div class="cg">
+<article class="sc"><img src="assets/sc-event.webp" width="368" height="294" loading="lazy" alt="Blue event table with balloons, serving trays and a rabbit sign"><h3>Event Helpers</h3><p>Parties, gatherings and celebrations.</p><button type="button" class="lm" data-cat="0" aria-label="Learn more about Event Helpers">Learn more <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></button></article>
+<article class="sc"><img src="assets/sc-care.webp" width="354" height="294" loading="lazy" alt="Wheelchair with a folded blanket and a blue heart"><h3>Elderly Caregiver</h3><p>Companionship, daily support and peace of mind.</p><button type="button" class="lm" data-cat="7" aria-label="Learn more about Elderly Caregiver">Learn more <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></button></article>
+<article class="sc"><img src="assets/sc-clean.webp" width="354" height="294" loading="lazy" alt="Cleaning bucket with spray bottles and a mop"><h3>Cleaning</h3><p>Homes, offices and spaces.</p><button type="button" class="lm" data-cat="2" aria-label="Learn more about Cleaning">Learn more <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></button></article>
+<article class="sc"><img src="assets/sc-moving.webp" width="356" height="294" loading="lazy" alt="Branded blue van with boxes on a hand truck"><h3>Moving &amp; Lifting</h3><p>Relocation, heavy items and setup.</p><button type="button" class="lm" data-cat="3" aria-label="Learn more about Moving &amp; Lifting">Learn more <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></button></article>
+</div></div></section>
+
+<section class="stage flip"><div class="wrap">
+<h2>Featured Updates</h2>
+<p class="sub">Pre-launch news and ways to get involved</p>
+<div class="track" id="trk" tabindex="0" aria-label="Featured updates">
+<div class="up" style="background:linear-gradient(135deg,#0a4fc4,#2a68d8)"><h3>Help us reach 1,000 workers</h3><p>Our pre-launch goal. Join the waitlist.</p><a class="btn" href="#worker">Join as a worker</a></div>
+<div class="up" style="background:linear-gradient(135deg,#102A43,#1b4b7a)"><h3>Try the AI assistant</h3><p>See a task become a job post. Demonstration only.</p><a class="btn" href="#ai">Open the demo</a></div>
+<div class="up" style="background:linear-gradient(135deg,#0b6b4b,#16885e)"><h3>Fair and safe by design</h3><p>Skills, availability and job needs decide matches.</p><a class="btn" href="#how">How it works</a></div>
+</div>
+<div class="ctl"><div class="dots" aria-hidden="true"><i class="on"></i><i></i><i></i></div><div><button id="pv" aria-label="Previous update">‹</button><button id="nx" aria-label="Next update">›</button></div></div>
+</div></section>
+
+<section class="team stage"><div class="wrap">
+<p class="eyebrow-l">Our worker network</p>
+<h2>Helpers for every task</h2>
+<p class="sub" data-i18nh>We are building our network. Goal: <b>1,000</b> worker sign-ups before launch. These are the kinds of helpers you will be able to hire.</p>
+<div class="vg">
+<article class="vc"><img class="ph" src="assets/svc-event.webp" width="274" height="242" loading="lazy" alt="Blue RabbitOTG polo shirt and cap, a handheld radio and an event badge"><div class="vb"><h3><img src="assets/rabbit-icon-card.png" width="50" height="46" alt="">Event Helpers</h3><p>Parties, gatherings and celebrations.</p><button type="button" class="lm" data-cat="0" aria-label="Learn more about Event Helpers">Learn more <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></button></div></article>
+<article class="vc"><img class="ph" src="assets/svc-photo.webp" width="270" height="242" loading="lazy" alt="Camera with a camera bag and lenses"><div class="vb"><h3><img src="assets/rabbit-icon-card.png" width="50" height="46" alt="">Photography</h3><p>Events, portraits and products.</p><button type="button" class="lm" data-cat="1" aria-label="Learn more about Photography">Learn more <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></button></div></article>
+<article class="vc"><img class="ph" src="assets/svc-clean.webp" width="269" height="242" loading="lazy" alt="Cleaning bucket with spray bottles, a vacuum cleaner, a mop and folded cloths"><div class="vb"><h3><img src="assets/rabbit-icon-card.png" width="50" height="46" alt="">Cleaning</h3><p>Homes, offices and spaces.</p><button type="button" class="lm" data-cat="2" aria-label="Learn more about Cleaning">Learn more <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></button></div></article>
+<article class="vc"><img class="ph" src="assets/svc-moving.webp" width="278" height="232" loading="lazy" alt="Branded blue van with boxes on a hand truck"><div class="vb"><h3><img src="assets/rabbit-icon-card.png" width="50" height="46" alt="">Moving &amp; Lifting</h3><p>Relocation, heavy items and setup.</p><button type="button" class="lm" data-cat="3" aria-label="Learn more about Moving &amp; Lifting">Learn more <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></button></div></article>
+<article class="vc"><img class="ph" src="assets/svc-care.webp" width="270" height="232" loading="lazy" alt="Wheelchair with a folded blanket and a heart"><div class="vb"><h3><img src="assets/rabbit-icon-card.png" width="50" height="46" alt="">Elderly Caregiver</h3><p>Companionship, daily support and peace of mind.</p><button type="button" class="lm" data-cat="7" aria-label="Learn more about Elderly Caregiver">Learn more <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></button></div></article>
+<article class="vc"><img class="ph" src="assets/svc-tutor.webp" width="265" height="232" loading="lazy" alt="Graduation cap on a stack of books with a pencil holder"><div class="vb"><h3><img src="assets/rabbit-icon-card.png" width="50" height="46" alt="">Home Tutor</h3><p>Personalized learning for every age.</p><button type="button" class="lm" data-cat="7" aria-label="Learn more about Home Tutor">Learn more <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></button></div></article>
+</div>
+</div></section>
+
+<section class="rel stage flip"><div class="wrap">
+<h2>Your most reliable helping partner</h2>
+<div class="rg">
+<div><b>ASK IN PLAIN WORDS</b><p>Tell the AI what you need. It asks only the questions that matter.</p></div>
+<div><b>CLEAR JOB POSTS</b><p>Every task becomes a summary you can edit and confirm.</p></div>
+<div><b>FAIR MATCHING</b><p>Workers are matched on skills, availability and job-related needs.</p></div>
+<div><b>HIRE YOUR WAY</b><p>Switch to manual hiring at any point and stay in control.</p></div>
+</div></div></section>
+
+<section class="stage"><div class="wrap">
+<h2>Explore more</h2>
+<div class="ex2">
+<div><div class="art"><img src="assets/explore-worker.webp" width="705" height="287" loading="lazy" alt="Smiling worker in a cap looking into the distance at dusk, with a sign-up icon"></div><h3>Become a worker</h3><p class="sub">Choose your jobs, hours and area, and earn on your schedule.</p><a class="btn pri" href="#worker">Learn more now</a></div>
+<div><div class="art"><img src="assets/explore-manual.webp" width="784" height="287" loading="lazy" alt="Laptop in a dim office showing a task list, with a clipboard icon"></div><h3>Hire manually</h3><p class="sub">Browse categories and build your own task without the AI.</p><a class="btn pri" href="#find">Learn more now</a></div>
+</div></div></section>
+
+<section id="ai" class="stage flip ai-sec"><div class="ai-glow" aria-hidden="true"></div><div class="wrap">
+<p class="eyebrow-l">AI task assistant</p>
+<h2>Tell our AI what you need</h2>
+<p class="sub">Describe your task in your own words. The assistant asks a few short questions and turns your answers into a job posting you can edit.</p>
+<div class="ai" id="aibox" data-open="false">
+<div class="ai-body"><div class="ai-inner">
+<div class="chat-h"><b>RabbitOTG assistant</b><span class="demo">Demonstration only: no real AI, matching or notifications</span><div class="chat-act"><a class="chip" href="#find">Hire manually</a><button class="chip" id="rs" type="button">Start over</button><button class="chip" id="aiclose" type="button">Close</button></div></div>
+<div class="prog"><i id="pg"></i></div>
+<div class="msgs" id="msgs" aria-live="polite" data-skip></div>
+</div></div>
+<div class="inp"><input id="ci" aria-label="Your message" placeholder="Write a request, like “I need two helpers for a birthday party”" autocomplete="off"><button class="send" id="cs" type="button" aria-label="Send message"><svg class="ico" aria-hidden="true"><use href="#i-up"/></svg></button></div>
+</div>
+<div class="chips ex ai-ex" id="aiex" role="group" aria-label="Example requests"><button class="chip" type="button">I need two helpers for a birthday party.</button><button class="chip" type="button">Find a photographer for this Saturday.</button><button class="chip" type="button">I need three people to help me move.</button><button class="chip" type="button">I need a cleaner for two hours.</button></div>
+<p class="note ai-note"><span class="demo">Demonstration only: no real AI, matching or notifications</span> <a href="#find">Prefer to hire manually? Browse categories.</a></p>
+</div></section>
+
+<section id="find" class="stage"><div class="wrap">
+<h2>Hire manually</h2>
+<p class="sub">Pick a category, describe the task and set your budget. You stay in control of every detail.</p>
+<div class="cats" id="cats" data-skip></div>
+<div class="panel" id="mf" hidden>
+<h3 id="mt">Create a task</h3>
+<div class="grid2">
+<div><label for="m1">Workers needed</label><input id="m1" type="number" min="1" value="1"></div>
+<div><label for="m2">Location</label><input id="m2" placeholder="Where is the task?"></div>
+<div><label for="m3">Date and time</label><input id="m3" type="datetime-local"></div>
+<div><label for="m4">Hours per worker</label><input id="m4" type="number" min="1" value="2"></div>
+<div><label for="m5">Budget per worker (HK$/hour)</label><input id="m5" type="number" min="0" placeholder="Optional"></div>
+</div>
+<div style="margin-top:12px"><label for="m6">What should workers do?</label><textarea id="m6" rows="3"></textarea></div>
+<div class="row"><button class="btn pri" id="mp" type="button">Preview job post</button></div>
+<div id="mo" style="margin-top:14px" aria-live="polite"></div>
+</div></div></section>
+
+<section id="how" class="stage flip"><div class="wrap">
+<h2>How it works</h2>
+<div class="steps">
+<div class="step"><div class="n">1</div><h3>Describe the task</h3><p>Chat with the assistant or fill in a short form. Either way you end with a clear job post.</p></div>
+<div class="step"><div class="n">2</div><h3>Confirm the details</h3><p>Review the full description, edit anything, then publish when it looks right.</p></div>
+<div class="step"><div class="n">3</div><h3>Workers respond</h3><p>Nearby workers who are available can accept. You compare profiles and offers.</p></div>
+<div class="step"><div class="n">4</div><h3>Get it done</h3><p>Coordinate in the app, finish the job, then rate each other.</p></div>
+</div>
+<p class="note" style="margin-top:14px">Safety first: tasks involving illegal, unsafe or age-restricted work are flagged. Workers are matched on skills, availability and job-related needs, never on gender by default.</p>
+</div></section>
+
+<section id="worker" class="stage"><div class="wrap two">
+<div><h2>Earn on your own schedule</h2>
+<p class="sub">Pick the jobs, hours and areas that suit you. Join the first 1,000 workers and help shape RabbitOTG before launch.</p>
+<ul class="tick"><li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Choose tasks near you</li><li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Set your own availability</li><li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Build a profile and reviews over time</li></ul></div>
+<div class="panel cta-card"><h3>Register as a worker</h3>
+<p class="note">It takes about 4 minutes. Keep your mobile number handy.</p>
+<div class="milestone light compact" data-milestone>
+<div class="ms-head"><div><p class="ms-kicker">Worker milestone</p><p class="ms-count"><b class="ms-num" data-ms-count>0</b><span class="ms-of"> / <span data-ms-goal>1,000</span></span></p><p class="ms-sub">workers registered</p></div><p class="ms-pct" data-ms-pct>0%</p></div>
+<div class="ms-track" role="progressbar" aria-valuemin="0" aria-valuemax="1000" aria-valuenow="0" aria-label="Worker registrations toward the goal"><i class="ms-fill" data-ms-fill></i><span class="ms-tick" style="left:10%"></span><span class="ms-tick" style="left:25%"></span><span class="ms-tick" style="left:50%"></span><span class="ms-tick" style="left:75%"></span><span class="ms-tick" style="left:100%"></span></div>
+<ol class="ms-marks" aria-hidden="true"><li style="left:10%">100</li><li style="left:25%">250</li><li style="left:50%">500</li><li style="left:75%">750</li><li style="left:100%">1,000</li></ol>
+<p class="ms-note"><span data-ms-left></span> <span class="ms-mode" data-ms-mode></span></p>
+</div>
+<div class="row"><a class="btn pri" href="#join">Register as a worker <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div></div></section>
+
+<section id="jobs" class="stage flip"><div class="wrap">
+<h2>Explore jobs</h2>
+<p class="sub">Live job listings will appear here after launch. Until then, these are the kinds of tasks RabbitOTG is built for.</p>
+<div class="chips" style="justify-content:center;margin-top:14px"><span class="chip">Birthday and private events</span><span class="chip">Photography and video</span><span class="chip">Moving and packing</span><span class="chip">Cleaning</span><span class="chip">Event setup</span><span class="chip">Waiters and catering</span><span class="chip">Delivery and errands</span><span class="chip">Shop assistance</span><span class="chip">Tutoring</span></div>
+</div></section>
+
+<section id="about" class="stage"><div class="wrap">
+<h2>About RabbitOTG</h2>
+<p class="sub">We connect people who need short-term help with people who want flexible work. No testimonials or ratings are shown yet because we have not launched. We will only publish real, verified numbers.</p>
+</div></section>
+</main>
+</div>
+<div id="v-join" hidden>
+<section class="stage flip join-sec"><div class="ai-glow" aria-hidden="true"></div><div class="wrap join-grid">
+<aside class="join-side">
+<p class="eyebrow-l left">Worker registration</p>
+<h1>Join RabbitOTG as a worker</h1>
+<p class="join-lead">Pick the jobs, hours and areas that suit you. Register once and be among the first 1,000 workers when we open.</p>
+<div class="milestone dark" data-milestone>
+<div class="ms-head"><div><p class="ms-kicker">Worker milestone</p><p class="ms-count"><b class="ms-num" data-ms-count>0</b><span class="ms-of"> / <span data-ms-goal>1,000</span></span></p><p class="ms-sub">workers registered</p></div><p class="ms-pct" data-ms-pct>0%</p></div>
+<div class="ms-track" role="progressbar" aria-valuemin="0" aria-valuemax="1000" aria-valuenow="0" aria-label="Worker registrations toward the goal"><i class="ms-fill" data-ms-fill></i><span class="ms-tick" style="left:10%"></span><span class="ms-tick" style="left:25%"></span><span class="ms-tick" style="left:50%"></span><span class="ms-tick" style="left:75%"></span><span class="ms-tick" style="left:100%"></span></div>
+<ol class="ms-marks" aria-hidden="true"><li style="left:10%">100</li><li style="left:25%">250</li><li style="left:50%">500</li><li style="left:75%">750</li><li style="left:100%">1,000</li></ol>
+<p class="ms-note"><span data-ms-left></span> <span class="ms-mode" data-ms-mode></span></p>
+</div>
+<ul class="join-points">
+<li><svg class="ico" aria-hidden="true"><use href="#i-clock2"/></svg><span>Takes about 4 minutes.</span></li>
+<li><svg class="ico" aria-hidden="true"><use href="#i-lock"/></svg><span>Your details are used only to verify you and to contact you about work. If you give your HKID, it is stored encrypted.</span></li>
+<li><svg class="ico" aria-hidden="true"><use href="#i-shield"/></svg><span>Registering does not guarantee jobs or income. We will contact you before we open.</span></li>
+</ul>
+<p class="join-other">Need help instead? <a href="#signup">Sign up as a customer</a></p>
+</aside>
+<div class="join-card" id="join-card">
+<p class="preview-banner" id="preview-banner" hidden><b>Preview mode.</b> <span>Nothing you enter here is sent, saved or counted. Connect the backend to go live.</span></p>
+<div id="join-form-wrap">
+<div class="stepper" aria-label="Registration progress"><p class="stepper-label"><span id="st-n">1</span> / 4 · <span id="st-t">About you</span></p><div class="stepper-bar" role="progressbar" aria-valuemin="1" aria-valuemax="4" aria-valuenow="1"><i id="st-fill"></i></div></div>
+<form id="jf" novalidate>
+<section class="fstep" data-step="1" hidden><h2 class="fstep-h" tabindex="-1">About you</h2><p class="fstep-sub">We use these details to confirm who you are.</p><div class="fld " data-f="name_en"><label for="f-name_en">Full name (as on your ID)</label><input id="f-name_en" name="name_en" type="text" placeholder="e.g. CHAN Tai Man" autocomplete="off" maxlength="60" aria-describedby="h-name_en e-name_en"><small class="hint" id="h-name_en">English letters, as printed on your identity document.</small><small class="err" id="e-name_en" role="alert" hidden></small></div><div class="fld " data-f="name_zh"><label for="f-name_zh">Chinese name (optional)</label><input id="f-name_zh" name="name_zh" type="text" placeholder="e.g. 陳大文" autocomplete="off" maxlength="30" aria-describedby="h-name_zh e-name_zh"><small class="err" id="e-name_zh" role="alert" hidden></small></div><div class="fld " data-f="hkid"><label for="f-hkid">HKID number (optional)</label><div class="addon"><svg class="ico" aria-hidden="true"><use href="#i-id"/></svg><input id="f-hkid" name="hkid" type="text" placeholder="A123456(7)" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="12" inputmode="text" aria-describedby="h-hkid e-hkid"></div><small class="hint" id="h-hkid">You can leave this blank for now. We may ask for it later, only if we need to verify you for a job. If you give it, it is stored encrypted.</small><small class="err" id="e-hkid" role="alert" hidden></small></div><fieldset class="fld" data-f="dob" aria-describedby="h-dob e-dob"><legend>Date of birth</legend><div class="dob"><select id="f-dob_d" name="dob_d" aria-label="Day"></select><select id="f-dob_m" name="dob_m" aria-label="Month"></select><select id="f-dob_y" name="dob_y" aria-label="Year"></select></div><small class="hint" id="h-dob">You must be 18 or older to register.</small><small class="err" id="e-dob" role="alert" hidden></small></fieldset><div class="fld " data-f="phone"><label for="f-phone">Mobile number</label><div class="addon"><span class="pre" aria-hidden="true">+852</span><input id="f-phone" name="phone" type="tel" placeholder="9123 4567" autocomplete="off" inputmode="numeric" maxlength="9" aria-describedby="h-phone e-phone"></div><small class="hint" id="h-phone">A Hong Kong number with 8 digits. We use it to contact you.</small><small class="err" id="e-phone" role="alert" hidden></small></div><label class="chk"><input type="checkbox" id="f-whatsapp" name="whatsapp"><span class="box"></span><span>I use WhatsApp on this number</span></label><div class="fld " data-f="email"><label for="f-email">Email address</label><div class="code-row"><input id="f-email" name="email" type="email" placeholder="you@example.com" autocomplete="email" maxlength="120" aria-describedby="h-email e-email"><button type="button" class="btn sec" id="f-email-send">Send code</button></div><small class="hint" id="h-email">We email you a 6-digit code to confirm this address. You will use the same email to sign in to the RabbitOTG Partner app.</small><small class="err" id="e-email" role="alert" hidden></small></div><div class="fld code-fld" data-f="email_code"><div class="code-box" id="f-code-box" hidden><label for="f-email_code">Code from the email</label><div class="code-row"><input class="code-input" id="f-email_code" name="email_code" type="text" inputmode="numeric" autocomplete="one-time-code" maxlength="6" placeholder="123456" aria-describedby="f-code-hint e-email_code"><button type="button" class="btn pri" id="f-email-check">Confirm</button></div><small class="hint" id="f-code-hint" aria-live="polite"></small></div><p class="email-ok" id="f-email-ok" hidden><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span>Email address confirmed.</span></p><small class="err" id="e-email_code" role="alert" hidden></small></div><div class="fld " data-f="district"><label for="f-district">District of residence</label><select id="f-district" name="district" aria-describedby="e-district"></select><small class="err" id="e-district" role="alert" hidden></small></div></section>
+<section class="fstep" data-step="2" hidden><h2 class="fstep-h" tabindex="-1">Your work</h2><p class="fstep-sub">Tell us what you can do. You can add more later.</p><fieldset class="fld" data-f="skills" aria-describedby="h-skills e-skills"><legend>What kind of work can you do?</legend><small class="hint" id="h-skills">Choose at least one.</small><div class="cards" id="skills-list"></div><small class="err" id="e-skills" role="alert" hidden></small></fieldset><fieldset class="fld" data-f="experience"><legend>Your experience</legend><div class="radios" id="exp-list"></div><small class="err" id="e-experience" role="alert" hidden></small></fieldset><fieldset class="fld" data-f="languages"><legend>Languages you speak</legend><div class="pills" id="lang-list"></div><small class="err" id="e-languages" role="alert" hidden></small></fieldset><div class="fld" data-f="bio"><label for="f-bio">Tell us about your experience (optional)</label><textarea id="f-bio" name="bio" rows="4" maxlength="300" aria-describedby="h-bio"></textarea><small class="hint" id="h-bio"><span id="bio-n">0</span>/300</small></div></section>
+<section class="fstep" data-step="3" hidden><h2 class="fstep-h" tabindex="-1">Your availability</h2><p class="fstep-sub">Choose when and where you can work.</p><fieldset class="fld" data-f="days"><legend>Days you can work</legend><div class="pills" id="days-list"></div><small class="err" id="e-days" role="alert" hidden></small></fieldset><fieldset class="fld" data-f="slots"><legend>Times of day</legend><div class="pills wide" id="slots-list"></div><small class="err" id="e-slots" role="alert" hidden></small></fieldset><div class="two-col"><div class="fld " data-f="hours"><label for="f-hours">Hours you can work each week</label><select id="f-hours" name="hours" aria-describedby="e-hours"></select><small class="err" id="e-hours" role="alert" hidden></small></div><div class="fld " data-f="from"><label for="f-from">You can start</label><select id="f-from" name="from" aria-describedby="e-from"></select><small class="err" id="e-from" role="alert" hidden></small></div></div><fieldset class="fld" data-f="areas"><legend>Where can you work?</legend><label class="chk"><input type="checkbox" id="f-anywhere" name="anywhere"><span class="box"></span><span>Anywhere in Hong Kong</span></label><div class="pills" id="areas-list"></div><small class="err" id="e-areas" role="alert" hidden></small></fieldset><div class="fld " data-f="rate"><label for="f-rate">Expected hourly rate in HK$ (optional)</label><input id="f-rate" name="rate" type="number" placeholder="e.g. 80" inputmode="numeric" min="1" max="2000" aria-describedby="h-rate e-rate"><small class="hint" id="h-rate">You can change this later. It does not promise any pay.</small><small class="err" id="e-rate" role="alert" hidden></small></div><div class="fld " data-f="fps"><label for="f-fps">FPS details for payment (optional)</label><input id="f-fps" name="fps" type="text" placeholder="FPS ID, mobile number or email" autocomplete="off" spellcheck="false" maxlength="120" aria-describedby="h-fps e-fps"><small class="hint" id="h-fps">We pay you by FPS after each completed job. You can add or change this later in the RabbitOTG Partner app.</small><small class="err" id="e-fps" role="alert" hidden></small></div></section>
+<section class="fstep" data-step="4" hidden><h2 class="fstep-h" tabindex="-1">Safety and consent</h2><p class="fstep-sub">Check your details, add an emergency contact and confirm.</p><div class="review" id="review" aria-live="polite"></div>
+<div class="two-col"><div class="fld " data-f="em_name"><label for="f-em_name">Emergency contact name</label><input id="f-em_name" name="em_name" type="text" autocomplete="off" maxlength="60" aria-describedby="h-em_name e-em_name"><small class="err" id="e-em_name" role="alert" hidden></small></div><div class="fld " data-f="em_phone"><label for="f-em_phone">Emergency contact mobile</label><div class="addon"><span class="pre" aria-hidden="true">+852</span><input id="f-em_phone" name="em_phone" type="tel" placeholder="9123 4567" autocomplete="off" inputmode="numeric" maxlength="9" aria-describedby="h-em_phone e-em_phone"></div><small class="err" id="e-em_phone" role="alert" hidden></small></div></div>
+<div class="consents">
+<div class="fld" data-f="c_work"><label class="chk"><input type="checkbox" id="f-c_work" name="c_work"><span class="box"></span><span>I am legally allowed to work in Hong Kong.</span></label><small class="err" id="e-c_work" role="alert" hidden></small></div>
+<div class="fld" data-f="c_true"><label class="chk"><input type="checkbox" id="f-c_true" name="c_true"><span class="box"></span><span>The information I gave is true and complete.</span></label><small class="err" id="e-c_true" role="alert" hidden></small></div>
+<div class="fld" data-f="c_pics"><label class="chk"><input type="checkbox" id="f-c_pics" name="c_pics"><span class="box"></span><span>I have read the Personal Information Collection Statement. I agree that RabbitOTG may collect and use my personal details to verify my identity and to contact me about work.</span></label><button type="button" class="linkbtn" id="pics-open">Read the statement</button><small class="err" id="e-c_pics" role="alert" hidden></small></div>
+<div class="fld"><label class="chk"><input type="checkbox" id="f-c_mkt" name="c_mkt"><span class="box"></span><span>Send me RabbitOTG updates (optional).</span></label></div>
+</div>
+<div class="hp" aria-hidden="true"><label for="f-website">Leave this field empty</label><input id="f-website" name="website" type="text" tabindex="-1" autocomplete="off"></div></section>
+<p class="form-err" id="form-err" role="alert" hidden></p>
+<div class="fnav"><button type="button" class="btn sec" id="f-back" hidden><svg class="ico" aria-hidden="true"><use href="#i-arrow-left"/></svg> Back</button><button type="button" class="btn pri" id="f-next">Continue</button></div>
+</form>
+</div>
+<div id="join-done" hidden tabindex="-1">
+<div class="done-ico"><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg></div>
+<h2>You are registered</h2>
+<p class="done-lead" id="done-lead"></p>
+<p class="done-ref"><span>Your reference</span><b id="done-ref">RB-000000</b></p>
+<ol class="done-steps"><li>We will contact you on the mobile number you gave, before we open.</li><li>We will check your identity and right to work before we offer any job.</li><li>Keep your reference number. You can use it if you need to contact us.</li></ol>
+<div class="row"><a class="btn pri" id="share-wa" href="#" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-share"/></svg> Share on WhatsApp</a><button type="button" class="btn sec" id="share-copy"><svg class="ico" aria-hidden="true"><use href="#i-copy"/></svg> Copy link</button></div>
+<p class="note" id="copy-msg" role="status"></p>
+<p class="done-back"><a href="#home">Back to the home page</a></p>
+</div>
+</div>
+</div></section>
+</div>
+<div id="v-signup" hidden>
+<section class="stage flip join-sec"><div class="ai-glow" aria-hidden="true"></div><div class="wrap join-grid">
+<aside class="join-side">
+<p class="eyebrow-l left">Customer sign-up</p>
+<h1>Sign up to hire help</h1>
+<p class="join-lead">Create your free account now. When the RabbitOTG app opens, sign in with the same email and post your first task.</p>
+<ul class="join-points">
+<li><svg class="ico" aria-hidden="true"><use href="#i-clock2"/></svg><span>Takes about 1 minute.</span></li>
+<li><svg class="ico" aria-hidden="true"><use href="#i-lock"/></svg><span>We use your details only to run your account and your tasks.</span></li>
+<li><svg class="ico" aria-hidden="true"><use href="#i-shield"/></svg><span>The app is not open yet. Signing up does not book any help and costs nothing.</span></li>
+</ul>
+<p class="join-other">Want to earn with RabbitOTG instead? <a href="#join">Register as a worker</a></p>
+</aside>
+<div class="join-card" id="signup-card">
+<p class="preview-banner" id="c-preview-banner" hidden><b>Preview mode.</b> <span>Nothing you enter here is sent, saved or counted. Connect the backend to go live.</span></p>
+<div id="signup-form-wrap">
+<form id="cf" novalidate>
+<h2 class="fstep-h" tabindex="-1">Your account</h2><p class="fstep-sub">You will use this email to sign in to the RabbitOTG app.</p>
+<div class="fld " data-f="name"><label for="c-name">Your name</label><input id="c-name" name="name" type="text" autocomplete="name" maxlength="60" aria-describedby="ce-name"><small class="err" id="ce-name" role="alert" hidden></small></div>
+<div class="fld " data-f="email"><label for="c-email">Email address</label><div class="code-row"><input id="c-email" name="email" type="email" placeholder="you@example.com" autocomplete="email" maxlength="120" aria-describedby="ch-email ce-email"><button type="button" class="btn sec" id="c-email-send">Send code</button></div><small class="hint" id="ch-email">We email you a 6-digit code to confirm this address.</small><small class="err" id="ce-email" role="alert" hidden></small></div><div class="fld code-fld" data-f="email_code"><div class="code-box" id="c-code-box" hidden><label for="c-email_code">Code from the email</label><div class="code-row"><input class="code-input" id="c-email_code" name="email_code" type="text" inputmode="numeric" autocomplete="one-time-code" maxlength="6" placeholder="123456" aria-describedby="c-code-hint ce-email_code"><button type="button" class="btn pri" id="c-email-check">Confirm</button></div><small class="hint" id="c-code-hint" aria-live="polite"></small></div><p class="email-ok" id="c-email-ok" hidden><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span>Email address confirmed.</span></p><small class="err" id="ce-email_code" role="alert" hidden></small></div>
+<div class="fld " data-f="phone"><label for="c-phone">Mobile number</label><div class="addon"><span class="pre" aria-hidden="true">+852</span><input id="c-phone" name="phone" type="tel" placeholder="9123 4567" autocomplete="tel-national" inputmode="numeric" maxlength="9" aria-describedby="ch-phone ce-phone"></div><small class="hint" id="ch-phone">A Hong Kong number with 8 digits, so we can reach you about your tasks.</small><small class="err" id="ce-phone" role="alert" hidden></small></div>
+<div class="consents">
+<div class="fld" data-f="c_pics"><label class="chk"><input type="checkbox" id="c-c_pics" name="c_pics"><span class="box"></span><span>I have read the Personal Information Collection Statement. I agree that RabbitOTG may use my details to run my account and my tasks.</span></label><button type="button" class="linkbtn" id="c-pics-open">Read the statement</button><small class="err" id="ce-c_pics" role="alert" hidden></small></div>
+<div class="fld"><label class="chk"><input type="checkbox" id="c-c_mkt" name="c_mkt"><span class="box"></span><span>Email me when the app is ready (optional).</span></label></div>
+</div>
+<div class="hp" aria-hidden="true"><label for="c-website">Leave this field empty</label><input id="c-website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+<p class="form-err" id="c-form-err" role="alert" hidden></p>
+<div class="fnav"><button type="submit" class="btn pri" id="c-submit">Create my account</button></div>
+</form>
+</div>
+<div id="signup-done" hidden tabindex="-1">
+<div class="done-ico"><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg></div>
+<h2>Your account is ready</h2>
+<p class="done-lead" id="c-done-lead"></p>
+<ol class="done-steps"><li>The RabbitOTG app is not available yet. If you ticked the box, we will email you when it is.</li><li>In the app, tell our assistant what you need, and it fills in the task for you.</li><li>When you post a task, the price is only held on your card. It is taken after the job is done and you confirm it.</li></ol>
+<p class="join-other dark-text">Want to earn too? <a href="#join">Register as a worker</a></p>
+<p class="done-back"><a href="#home">Back to the home page</a></p>
+</div>
+</div>
+</div></section>
+</div>
+<div id="v-privacy" hidden>
+<section class="stage priv-sec"><div class="wrap narrow">
+<p class="draft-note" id="pics-draft" hidden>Draft text, waiting for legal review.</p>
+<template id="tpl-pics"><div class="pics">
+<h2>Who we are</h2><p>RabbitOTG (Rabbit On The Go) is an on-demand part-time work platform for Hong Kong. We are responsible for the personal data you give us when you register as a worker or sign up as a customer.</p>
+<h2>What we collect</h2><p>If you register as a worker: your name, date of birth, mobile number, email address, district, skills, languages, availability, expected hourly rate, a short description, an emergency contact, and your consents. If you choose to give them, your HKID number and your FPS details for payment.</p>
+<p>If you sign up as a customer: your name, email address, mobile number and consents, and later the tasks you post and your messages with helpers.</p>
+<h2>Why we collect it</h2><ul><li>To confirm your identity and right to work before we offer you jobs.</li><li>To contact you about RabbitOTG and about work.</li><li>To confirm your email address with a one-time code, and to let you sign in to our apps with it.</li><li>To match you with tasks by skills, availability and area.</li><li>To pay workers for completed jobs, and to run customers' accounts and tasks.</li><li>To keep workers and customers safe.</li><li>To count registrations toward our public goal. Only the total number is shown, never personal data.</li></ul>
+<h2>Your HKID number</h2><p>Giving your HKID number is optional when you register. We may ask for it later, only if we need to verify who you are before a job. If you give it, it is stored encrypted and shown only in masked form. Only authorised staff can see it. We do not copy your ID card.</p>
+<h2>Who can see your data</h2><p>Authorised RabbitOTG staff, and technology providers who host the data, send emails or handle card payments for us under confidentiality. We do not sell your personal data. We will not show your HKID number to customers.</p>
+<h2>If you do not give it</h2><p>Giving us the fields marked as required is voluntary, but we cannot register you without them.</p>
+<h2>How long we keep it</h2><p>We keep your data only as long as we need it for these purposes. You can ask us to delete your registration at any time.</p>
+<h2>Your rights</h2><p>You can ask to see, correct or delete the personal data we hold about you. <span class="pics-contact">We will publish our contact details before we open.</span></p>
+<h2>Updates and marketing</h2><p>We only send you updates if you tick the optional box. You can withdraw at any time.</p>
+</div></template>
+<h1>Privacy and data statement</h1>
+<p class="priv-lead">This explains what personal data RabbitOTG collects when you register as a worker, why we collect it, and your rights under the Personal Data (Privacy) Ordinance of Hong Kong.</p>
+<div id="pics-page"></div>
+<p class="done-back"><a class="btn pri" href="#join">Register as a worker</a></p>
+</div></section>
+</div>
+<dialog id="pics-dialog" aria-labelledby="pd-title"><div class="pd-head"><h2 id="pd-title">Personal Information Collection Statement</h2><button type="button" class="chip" id="pd-close">Close</button></div><div class="pd-body" id="pd-body"></div></dialog>
+
+<footer><div class="wrap"><div><img src="assets/rabbitotg-logo.webp" width="125" height="32" alt="RabbitOTG"><span>On-demand help. Wherever life takes you.</span></div><div class="foot-r"><nav class="foot-links" aria-label="Footer"><a href="#signup">Sign up to hire help</a><a href="#join">Register as a worker</a><a href="#privacy">Privacy and data</a></nav><span>Pre-launch preview. Statistics and AI matching are not live.</span></div></div></footer>
+<a class="fab" href="#ai" aria-label="Open the AI assistant"><img src="assets/rabbit-icon.png" width="42" height="32" alt=""></a>
+<script src="js/config.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/i18n.cn.js"></script>
+<script src="js/captcha.js"></script>
+<script src="js/store.js"></script>
+<script src="js/emailcode.js"></script>
+<script src="js/main.js"></script>
+<script src="js/join.js"></script>
+<script src="js/signup.js"></script>
+</body>
+</html>

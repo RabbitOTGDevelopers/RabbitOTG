@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Firebase project rabbitotg-e49e5: written by tools/firebase-android.mjs from google-services.json. -->
+<resources>
+    <string name="google_app_id" translatable="false">1:104526247222:android:305367ed95dd6d0fc06f97</string>
+    <string name="gcm_defaultSenderId" translatable="false">104526247222</string>
+    <string name="project_id" translatable="false">rabbitotg-e49e5</string>
+    <string name="google_api_key" translatable="false">AIzaSyAxWlJyhyJOgC3RybujfW4WDfiQ9bAZiTU</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyAxWlJyhyJOgC3RybujfW4WDfiQ9bAZiTU</string>
+    <string name="google_storage_bucket" translatable="false">rabbitotg-e49e5.firebasestorage.app</string>
+</resources>

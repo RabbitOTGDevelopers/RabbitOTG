@@ -1,0 +1,8 @@
+.wrangler/
+.dev.vars
+node_modules/
+RabbitOTG-SECRETS-SAVE-THEN-DELETE.txt
+backups/
+
+# Firebase service account keys (secret: they go into Cloudflare through tools/setup.mjs, never into the project)
+*firebase-adminsdk*.json

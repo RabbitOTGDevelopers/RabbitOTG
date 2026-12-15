@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>RabbitOTG admin</title>
+<link rel="icon" href="favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png"><link rel="icon" type="image/png" sizes="192x192" href="assets/favicon-192.png"><link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+<header class="top"><div class="wrap bar"><img src="assets/rabbitotg-logo.webp" width="125" height="32" alt="RabbitOTG"><b>Admin</b><span class="grow"></span><button id="out" class="ghost" hidden>Sign out</button></div></header>
+<main class="wrap">
+<section id="login" class="card narrow">
+<h1>Sign in</h1>
+<p class="mute">Enter your admin token. It was shown once when you ran the setup, and saved in the secrets file.</p>
+<form id="lf"><label for="tok">Admin token</label><input id="tok" type="password" autocomplete="off" spellcheck="false" required><button class="pri" type="submit">Sign in</button></form>
+<p id="lerr" class="err" role="alert" hidden></p>
+</section>
+<section id="app" hidden>
+<nav class="tabs" role="tablist" aria-label="Admin sections">
+<button role="tab" id="tab-workers" data-tab="workers" aria-selected="true">Workers</button>
+<button role="tab" id="tab-apps" data-tab="apps" aria-selected="false">Applicants <span id="appcount" class="badge" hidden></span></button>
+<button role="tab" id="tab-tasks" data-tab="tasks" aria-selected="false">Tasks <span id="hotcount" class="badge" hidden></span></button>
+<button role="tab" id="tab-payouts" data-tab="payouts" aria-selected="false">Payouts <span id="owedcount" class="badge soft" hidden></span></button>
+</nav>
+<div id="pane-workers" role="tabpanel" aria-labelledby="tab-workers">
+<div class="tiles" id="tiles"></div>
+<div class="goal"><div class="goalrow"><b id="goaltxt"></b><span class="mute" id="goalpct"></span></div><div class="track"><i id="goalfill"></i></div></div>
+<div class="tools">
+<input id="q" type="search" placeholder="Search name, phone, email, district or reference" aria-label="Search">
+<select id="fs" aria-label="Filter by status"><option value="">All statuses</option><option>new</option><option>contacted</option><option value="verified">verified (can work)</option><option>rejected</option></select>
+<button id="refresh" class="ghost">Refresh</button>
+<button id="csv" class="pri">Download CSV</button>
+</div>
+<p class="mute" id="shown"></p>
+<div class="tablewrap"><table><thead><tr><th>Registered</th><th>Ref</th><th>Name</th><th>Mobile</th><th>Email</th><th>District</th><th>Work</th><th>Status</th><th></th></tr></thead><tbody id="rows"></tbody></table></div>
+<p id="empty" class="mute" hidden>No registrations yet.</p>
+</div>
+<div id="pane-apps" role="tabpanel" aria-labelledby="tab-apps" hidden>
+<p class="mute">People who applied in the Partner app. Their ID documents are in your Google Form answers: find them by the email shown. Check them, then press Approve so they can see jobs.</p>
+<div class="tools"><button id="arefresh" class="ghost">Refresh</button></div>
+<div class="tablewrap"><table><thead><tr><th>Applied</th><th>Ref</th><th>Name</th><th>Mobile</th><th>Email</th><th>Work</th><th>Form sent</th><th>Status</th><th></th></tr></thead><tbody id="arows"></tbody></table></div>
+<p id="aempty" class="mute" hidden>No applicants yet.</p>
+</div>
+<div id="pane-tasks" role="tabpanel" aria-labelledby="tab-tasks" hidden>
+<div id="hotbanner" class="alert" role="alert" hidden></div>
+<div id="hotcards"></div>
+<div class="tools">
+<select id="ts" aria-label="Filter tasks by status"><option value="">All statuses</option><option value="awaiting_payment">Waiting for payment</option><option value="open">Finding a worker</option><option value="accepted">Accepted</option><option value="in_progress">In progress</option><option value="awaiting_confirm">Waiting for customer to confirm</option><option value="completed">Completed</option><option value="cancelled">Cancelled</option><option value="expired">Expired</option></select>
+<button id="trefresh" class="ghost">Refresh</button>
+</div>
+<p class="mute" id="tshown"></p>
+<div class="tablewrap"><table><thead><tr><th>Posted</th><th>Task</th><th>Start</th><th>Status</th><th>Price</th><th>Customer</th><th>Worker</th><th>Notes</th></tr></thead><tbody id="trows"></tbody></table></div>
+<p id="tempty" class="mute" hidden>No tasks yet.</p>
+</div>
+<div id="pane-payouts" role="tabpanel" aria-labelledby="tab-payouts" hidden>
+<p class="mute">What you owe workers for completed jobs. Send the amount by bank transfer to the details shown (bank / account holder / account number), then press Mark paid. The worker sees it in Earnings.</p>
+<div class="tiles" id="ptiles"></div>
+<div class="tools"><button id="prefresh" class="ghost">Refresh</button></div>
+<div class="tablewrap"><table><thead><tr><th>Completed</th><th>Task</th><th>Worker</th><th>Bank details</th><th>Amount</th><th>Status</th><th></th></tr></thead><tbody id="prows"></tbody></table></div>
+<p id="pempty" class="mute" hidden>Nothing owed yet.</p>
+</div>
+</section>
+<p id="msg" class="toast" role="status" hidden></p>
+</main>
+<dialog id="dlg"><div class="dhead"><h2 id="dt"></h2><button class="ghost" id="dclose">Close</button></div><div id="dbody"></div></dialog>
+<script src="js/admin.js"></script>
+</body>
+</html>
